@@ -4,6 +4,7 @@ backend_packages = [
     "pants.backend.experimental.javascript",
     "pants.backend.experimental.typescript",
 ]
+print_stacktrace = true
 
 [source]
 root_patterns = [
